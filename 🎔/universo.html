@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso pequeno universo 🎔</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Georgia, serif;
+            color: #fff5ed;
+            background: radial-gradient(ellipse at bottom, #33264d 0%, #17152d 55%, #0c1021 100%);
+            overflow-x: hidden;
+        }
+
+        .universo {
+            min-height: 100vh;
+            padding: 45px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        h1 {
+            color: #ffdce8;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .subtitulo {
+            color: #e8d8ee;
+            font-size: 16px;
+            margin-bottom: 35px;
+        }
+
+        .ceu {
+            max-width: 650px;
+            min-height: 420px;
+            margin: auto;
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 180px);
+            place-items: center;
+        }
+
+        .estrela {
+            border: none;
+            background: transparent;
+            color: #fff4c9;
+            font-size: 43px;
+            cursor: pointer;
+            animation: brilhar 2s infinite alternate;
+            transition: transform .3s;
+            text-shadow: 0 0 12px #fff0b5, 0 0 25px #e9a9d5;
+        }
+
+        .estrela:hover {
+            transform: scale(1.4);
+        }
+
+        .estrela.especial {
+            font-size: 65px;
+            color: #ffe5a3;
+            text-shadow: 0 0 18px #ffe5a3, 0 0 40px #f5b8dc;
+            animation: especial 1.5s infinite alternate;
+        }
+
+        @keyframes brilhar {
+            from { opacity: .55; }
+            to { opacity: 1; }
+        }
+
+        @keyframes especial {
+            from { transform: scale(1); }
+            to { transform: scale(1.18); }
+        }
+
+        .mensagem {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(5, 7, 20, .75);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 5;
+        }
+
+        .mensagem-conteudo {
+            background: #fff5ed;
+            color: #594357;
+            max-width: 440px;
+            width: 100%;
+            padding: 30px;
+            border-radius: 22px;
+            box-shadow: 0 0 35px rgba(255, 190, 225, .3);
+            animation: aparecer .3s ease;
+        }
+
+        .mensagem-conteudo h2 {
+            color: #c56d91;
+            margin-top: 0;
+        }
+
+        .mensagem-conteudo p {
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .fechar, .voltar {
+            border: none;
+            border-radius: 25px;
+            padding: 12px 22px;
+            background: #d87591;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+
+        .voltar {
+            background: rgba(255, 220, 235, .15);
+            border: 1px solid #e9c6dc;
+            margin-top: 20px;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: scale(.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @media (max-width: 500px) {
+            .ceu {
+                grid-template-rows: repeat(2, 140px);
+            }
+
+            .estrela {
+                font-size: 36px;
+            }
+
+            .estrela.especial {
+                font-size: 52px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="universo">
+        <h1>Nosso pequeno universo 🎔</h1>
+
+        <p class="subtitulo">
+            Cada estrelinha guarda um pedacinho do que sinto por você.
+            Toque nelas e descubra.
+        </p>
+
+        <section class="ceu">
+            <button class="estrela" onclick="abrirMensagem(0)">✦</button>
+            <button class="estrela" onclick="abrirMensagem(1)">✧</button>
+            <button class="estrela" onclick="abrirMensagem(2)">✦</button>
+            <button class="estrela" onclick="abrirMensagem(3)">✧</button>
+            <button class="estrela" onclick="abrirMensagem(4)">✦</button>
+            <button class="estrela especial" onclick="abrirMensagem(5)">✦</button>
+        </section>
+
+        <button class="voltar" onclick="window.location.href='história.html'">
+    Voltar à nossa história
+</button>
+    </main>
+
+    <div class="mensagem" id="janela" onclick="fecharFora(event)">
+        <div class="mensagem-conteudo">
+            <h2 id="titulo"></h2>
+            <p id="texto"></p>
+            <button class="fechar" onclick="fecharMensagem()">Fechar</button>
+        </div>
+    </div>
+
+    <script>
+        const mensagens = [
+            {
+                titulo: "Sua risada 🎔",
+                texto: "Você não faz ideia do quanto fico feliz ao ouvir sua risada. É um daqueles sons que eu poderia ouvir milhares de vezes e nunca me cansaria. Se dependesse de mim, gostaria de ouvir essa risada pelo resto da minha vida."
+            },
+            {
+                titulo: "Sua companhia 🎔",
+                texto: "Estar na sua companhia é uma das melhores coisas que existem. Com você por perto, sinto como se pudesse enfrentar qualquer coisa, como se tudo fosse um pouquinho mais fácil. Sua presença faz diferença até nos momentos mais simples."
+            },
+            {
+                titulo: "O quanto você é cuidadosa 🎔",
+                texto: "Independentemente de quanto eu tentasse esconder, você sempre parecia saber quando eu não estava bem ou quando estava passando por alguma coisa. Você percebia até quando eu não conseguia colocar em palavras o que estava sentindo. E, mesmo assim, sempre esteve ali por mim, demonstrando seu cuidado e me fazendo sentir que eu não estava sozinho."
+            },
+            {
+                titulo: "Você esteve ali por mim 🎔",
+                texto: "Talvez você nem tenha percebido, mas sua presença fez diferença em tantos momentos da minha vida. Às vezes, uma conversa, uma mensagem ou simplesmente saber que eu tinha você ali já mudava completamente o meu dia. Sou muito grato por não ter precisado enfrentar tudo sentindo que estava sozinho."
+            },
+            {
+                titulo: "Você se importa comigo 🎔",
+                texto: "Mesmo de longe, você sempre encontrou uma maneira de cuidar de mim. Quando eu estava doente ou sentindo alguma dor, você se preocupava, insistia para que eu procurasse um médico e sempre me aconselhava. Mesmo sem poder estar fisicamente ao meu lado, você fazia questão de demonstrar que se importava comigo e queria me ver bem. E isso significa muito para mim."
+            },
+            {
+                titulo: "Por que eu escolho você 🎔",
+                texto: "Depois de todos esses momentos que vivemos, mesmo à distância, percebi que não quero outra pessoa ao meu lado presencialmente. Eu quero que seja você. Afinal, você é a pessoa por quem me apaixonei perdidamente e por quem continuo sendo completamente apaixonado até hoje, independentemente de tudo o que passamos. Se existe alguém com quem eu gostaria de viver todas essas experiências, é você."
+            }
+        ];
+
+        function abrirMensagem(indice) {
+            document.getElementById("titulo").textContent = mensagens[indice].titulo;
+            document.getElementById("texto").textContent = mensagens[indice].texto;
+            document.getElementById("janela").style.display = "flex";
+        }
+
+        function fecharMensagem() {
+            document.getElementById("janela").style.display = "none";
+        }
+
+        function fecharFora(event) {
+            if (event.target.id === "janela") {
+                fecharMensagem();
+            }
+        }
+    </script>
+</body>
+</html>

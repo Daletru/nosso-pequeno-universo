@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa história 🎔</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #fff5ed;
+            display: block;
+            font-family: Georgia, serif;
+            color: #754d55;
+            overflow-x: hidden;
+        }
+
+        .inicio {
+            text-align: center;
+            padding: 30px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #d87591;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .mensagem {
+            margin-top: 20px;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        .botao {
+            margin-top: 30px;
+            padding: 15px 28px;
+            border: none;
+            border-radius: 30px;
+            background: #e88da5;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: #d87591;
+            transform: scale(1.05);
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            scroll-margin-top: 20px;
+        }
+
+        .carta {
+            display: none;
+            padding: 25px;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(180, 120, 140, 0.12);
+            width: 350px;
+            max-width: 100%;
+            min-height: 500px;
+            text-align: left;
+        }
+
+        .carta h2 {
+            color: #d87591;
+            margin-bottom: 15px;
+        }
+
+        .carta p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        #continuar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="inicio">
+
+        <h1>Nossa história 🎔</h1>
+
+        <p class="mensagem">
+            Um pouco do que tem no meu coraçãozinho, viu.
+        </p>
+
+        <button class="botao" onclick="abrirCarta()">
+            Conhecer nossa história
+        </button>
+
+        <div class="cards-container">
+
+            <div id="carta" class="carta">
+                <h2>Desde o início ♡</h2>
+
+                <p>
+                    No início, eu achei que você era apenas uma mulher qualquer,
+                    que não teríamos tanta sintonia e que não iríamos nos dar tão bem.
+                    Por isso, ficava te zoando até demais e achava que não ia dar em nada.
+                    Nunca nem pensei nessa possibilidade, tanto que eu nem sabia que
+                    você tinha tido interesse em mim no início KKKKKK.
+                </p>
+
+                <p>
+                    Madrugadas te dando tela de God of War, conversas e eu falando
+                    sobre fazer couple de amigos do Leon e da Ada.
+                    Você, toda inocente, aceitou.
+                </p>
+
+                <p>
+                    A partir disso, fomos nos aproximando cada vez mais, jogando,
+                    nos divertindo e brincando. Foi o começo de algo que me prendeu
+                    de um jeito que eu nunca tinha esperado.
+                </p>
+
+                <p>
+                    Você achando que eu queria a Chloe, sendo que meus olhos estavam
+                    em você. Eu só negava.
+                </p>
+            </div>
+
+            <div id="carta2" class="carta">
+                <h2>Quando meu coraçãozinho começou a desejar você</h2>
+
+                <p>
+                    Bom, eu sempre te mandava mensagens e enchia o saco,
+                    independentemente da hora, do lugar ou do que eu estivesse fazendo.
+                    Sempre quis conversar com você e te queria por perto.
+                    Afinal, o interesse já era grande até demais.
+                </p>
+
+                <p>
+                    Mas foi quando percebi que realmente queria você que as coisas
+                    ficaram mais claras: quando você se afastou e me ignorava,
+                    eu já nem sabia mais o que fazer. Mas eu sempre corri atrás.
+                    Não podia abandonar o meu coração nesse sentimento.
+                </p>
+
+                <p>
+                    Você tocou no meu coração de um jeito que jamais achei que seria
+                    tocado. Esteve presente em todos os momentos, mesmo quando você
+                    só queria se afastar.
+                </p>
+
+                <p>
+                    E eu percebia que, quando você me respondia, eu só queria mais
+                    e mais. Era o que eu queria e o que meu corpo implorava:
+                    ouvir sua voz, sua risada e ter você por perto.
+                </p>
+
+                <p>
+                    Foram momentos bem tristes. Dava para perceber pela minha voz, né?
+                </p>
+            </div>
+
+            <div id="carta3" class="carta">
+                <h2>Quando você nos deu uma chance ♡</h2>
+
+                <p>
+                    Naquele dia, estávamos jogando RP e você tinha saído para comprar
+                    comida e uma mochila para mim, afinal, já estava na cidade há mais
+                    tempo do que eu.
+                </p>
+
+                <p>
+                    Quando voltou, percebeu que eu não estava como de costume. Você
+                    sempre me via brincando, zoando e fazendo graça, mas naquele dia
+                    minha voz estava diferente. Eu estava triste, mais quietinho e
+                    encolhido na minha.
+                </p>
+
+                <p>
+                    Você veio conversar comigo, querendo entender o que eu estava
+                    sentindo e se tinha acontecido alguma coisa. E, no fundo, você
+                    sabia que aquela tristeza tinha muito a ver com o fato de ainda
+                    não ter nos dado uma chance.
+                </p>
+
+                <p>
+                    Conversamos, e você me explicou que tinha medo de se machucar e
+                    também de me machucar. Eu entendi seus receios e respeitei o que
+                    você sentia. Mas, mesmo com todos esses medos, você decidiu nos
+                    dar uma chance.
+                </p>
+
+                <p>
+                    E foi assim que tivemos o nosso segundo começo. Depois de tantas
+                    vezes em que você me ignorou e machucou meu coraçãozinho,
+                    finalmente estávamos começando algo juntos.
+                </p>
+
+                <p>
+                    Talvez você nem imagine o quanto aquele momento significou para
+                    mim, mas eu guardo com muito carinho o dia em que você decidiu
+                    tentar comigo. ♡
+                </p>
+            </div>
+
+            <div id="carta4" class="carta">
+                <h2>Nossas madrugadas ♡</h2>
+
+                <p>
+                    Lembro de quando você não podia jogar no PC de madrugada e eu
+                    fazia tela de tudo para você acompanhar. Depois, você começou a
+                    fazer tela do seu Twitter e Pinterest, e eu ficava dando risada
+                    das coisas que apareciam.
+                </p>
+
+                <p>
+                    Também teve a época em que eu compartilhava o GTA e você
+                    descobria, mais uma vez, o quanto eu era ruim de mira. Você me
+                    zoava bastante, mas, convenhamos, eu realmente merecia KKKKKKK.
+                </p>
+
+                <p>
+                    Eram nossas conversas, as brincadeiras e aquela sensação de que
+                    o tempo passava rápido demais quando estávamos juntos. Até quando
+                    viajei para o Rio de Janeiro, tudo o que eu queria era ficar
+                    jogando e conversando com você por horas. Eu sentia muita saudade
+                    de estar perto de você, mesmo que fosse através de uma tela.
+                </p>
+
+                <p>
+                    E como esquecer das nossas madrugadas bêbados, com eu dando super
+                    em cima de você? KKKKKKK. Acho que você já estava acostumada com
+                    as minhas investidas.
+                </p>
+
+                <p>
+                    No fim, eram essas pequenas coisas que faziam nossas madrugadas
+                    serem tão especiais. Não importava muito o que estávamos fazendo,
+                    porque eu só queria aproveitar mais um pouquinho da sua companhia. ♡
+                </p>
+            </div>
+
+            <div id="carta5" class="carta">
+                <h2>Pequenos detalhes que me fazem amar você ♡</h2>
+
+                <p>
+                    Uma das coisas que mais admiro em você é o quão forte você é.
+                    Por aguentar tantas coisas pelas quais muitas pessoas desistiriam,
+                    por continuar lutando pelo que quer e deseja e por não deixar de
+                    se importar com aquilo que é importante para você.
+                </p>
+
+                <p>
+                    Admiro também o quanto você se importa comigo. Até mesmo quando
+                    eu estava errado, você estava ali. Como naquele momento em que me
+                    perguntou: "Quer que eu te ajude a acabar com eles?". KKKKKKK.
+                    Talvez pareça uma coisa pequena, mas são essas atitudes que
+                    mostram o quanto você se importa.
+                </p>
+
+                <p>
+                    E como esquecer de quando você quase fechou o tempo com a Yasmin
+                    porque fui ajudá-la e me preocupei com ela? Ou daquela fofoca que
+                    eu passei e você estava lá comigo? KKKKKKK.
+                </p>
+
+                <p>
+                    São lembranças assim, entre tantas outras, que me fazem admirar
+                    cada vez mais quem você é. Você esteve comigo em momentos que
+                    talvez nem imagine o quanto foram importantes para mim.
+                </p>
+
+                <p>
+                    Eu poderia passar horas falando de cada detalhe, mas acho que
+                    tudo se resume a uma coisa: eu não poderia ter alguém melhor na
+                    minha vida. Tenho muito carinho, admiração e amor por você. ♡
+                </p>
+            </div>
+
+            <div id="carta6" class="carta">
+                <h2>Se eu pudesse escolher novamente ♡</h2>
+
+                <p>
+                    São tantas coisas que aconteceram entre nós que eu não consigo
+                    simplesmente desistir de você. Sinto que, se eu te perdesse,
+                    passaria meus dias tentando encontrar o caminho de volta para os
+                    seus braços e para o seu carinho. Talvez seja um pouco demais da
+                    minha parte, mas essa é a realidade do que sinto.
+                </p>
+
+                <p>
+                    Eu só tenho a agradecer por você ter entrado na minha vida e por
+                    ainda fazer parte dela. Também quero te pedir desculpas por não
+                    ter feito tudo certo. Sei que tenho meus erros e minhas
+                    dificuldades, mas quero melhorar, por você e por nós.
+                </p>
+
+                <p>
+                    Mesmo sendo irritadinha, você tem paciência comigo. Mesmo sendo
+                    ligada nos 220, consegue ser mais tranquila quando está comigo.
+                    São essas pequenas diferenças e tantas outras coisas que me
+                    fazem ser ainda mais apaixonado por você.
+                </p>
+
+                <p>
+                    Eu sou completamente louco por você, Marceline Alves. Se pudesse
+                    escolher novamente, ainda escolheria você. Eu quero você ao meu
+                    lado pelo resto da minha vida.
+                </p>
+
+                <p>
+                    Obrigado por tudo, de verdade. Por cada momento, cada conversa,
+                    cada cuidado e por todas as lembranças que construímos juntos.
+                    Você é alguém muito especial para mim, e eu espero que nunca
+                    duvide do tamanho do carinho e do amor que sinto por você. ♡
+                </p>
+            </div>
+
+        </div>
+
+        <button id="continuar" class="botao"
+            onclick="window.location.href='universo.html'">
+            Conhecer nosso pequeno universo 🎔
+        </button>
+
+    </main>
+
+    <script>
+        function abrirCarta() {
+            document.getElementById("carta").style.display = "block";
+            document.getElementById("carta2").style.display = "block";
+            document.getElementById("carta3").style.display = "block";
+            document.getElementById("carta4").style.display = "block";
+            document.getElementById("carta5").style.display = "block";
+            document.getElementById("carta6").style.display = "block";
+            document.getElementById("continuar").style.display = "inline-block";
+
+            document.querySelector(".cards-container").scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }
+    </script>
+
+</body>
+</html>

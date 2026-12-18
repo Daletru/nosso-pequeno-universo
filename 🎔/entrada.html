@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um pequeno universo 🎔</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Georgia, serif;
+            color: #fff5ed;
+            background: radial-gradient(ellipse at bottom, #33264d 0%, #17152d 55%, #0c1021 100%);
+            overflow: hidden;
+        }
+
+        .conteudo {
+            padding: 30px;
+            max-width: 550px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .coracao {
+            font-size: 75px;
+            color: #ffdce8;
+            text-shadow: 0 0 20px #e9a9d5;
+            animation: flutuar 3s infinite ease-in-out;
+        }
+
+        h1 {
+            color: #ffdce8;
+            font-size: 32px;
+            margin-bottom: 18px;
+        }
+
+        p {
+            color: #e8d8ee;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .botao {
+            padding: 14px 28px;
+            border: 1px solid #f4c9df;
+            border-radius: 30px;
+            background: #d87591;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .botao:hover {
+            background: #e895ad;
+            transform: scale(1.06);
+        }
+
+        .estrela {
+            position: absolute;
+            color: #fff4c9;
+            animation: brilhar 2s infinite alternate;
+            text-shadow: 0 0 12px #fff0b5;
+        }
+
+        .estrela:nth-child(1) {
+            top: 15%;
+            left: 15%;
+            font-size: 25px;
+        }
+
+        .estrela:nth-child(2) {
+            top: 25%;
+            right: 18%;
+            font-size: 18px;
+        }
+
+        .estrela:nth-child(3) {
+            bottom: 20%;
+            left: 22%;
+            font-size: 20px;
+        }
+
+        .estrela:nth-child(4) {
+            bottom: 15%;
+            right: 15%;
+            font-size: 28px;
+        }
+
+        @keyframes flutuar {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        @keyframes brilhar {
+            from {
+                opacity: .35;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <span class="estrela">✦</span>
+    <span class="estrela">✧</span>
+    <span class="estrela">✦</span>
+    <span class="estrela">✧</span>
+
+    <main class="conteudo">
+
+        <div class="coracao">🎔</div>
+
+        <h1>Existe um pequeno universo...</h1>
+
+        <p>
+            ...que preparei especialmente para você.
+            Nele, cada estrelinha guarda um pedacinho
+            do que sinto e de tudo aquilo que você representa
+            para mim.
+        </p>
+
+        <button class="botao" onclick="entrarNaHistoria()">
+            Entrar no meu coraçãozinho
+        </button>
+
+    </main>
+
+    <script>
+        function entrarNaHistoria() {
+            window.location.href = "história.html";
+        }
+    </script>
+
+</body>
+</html>
